@@ -18,19 +18,19 @@ Steps are labelled: **Fetch** reads a fact exactly, **Judge** needs weighing, **
 
 ## 1. Read the profile and records (Fetch)
 
-Read `business/profile.md` or the profile record: chase rules, capacity, voice. Read [RECORDS.md](references/RECORDS.md), then every open enquiry, opportunity and proposal, with their latest activities. Keep one store. When it's a CRM, the CRM is the record: read and update it through the profile's mapping, use its own stage names, and don't build a list of your own beside it. If the user keeps notes elsewhere (a spreadsheet, the inbox), bring the facts into the store rather than working from two places.
+Read `business/profile.md` or the profile record: chase rules, capacity, voice and record mapping. Read [RECORDS.md](references/RECORDS.md), then every open enquiry, opportunity and proposal, with their latest activities. Use the one store named in the profile. Other sources (such as the inbox) supply evidence, not a second pipeline. A read-only review changes nothing.
 
-The sales stages are discovery, proposal, won and lost, with scoping inside discovery. Prospects and leads are not deals until discovery is booked. Delivery, acceptance and support happen after `won` and are tracked outside this review.
+Discovery (including scoping), proposal, won and lost describe the sales steps. Use the store's stages and human-readable categories through the profile's mapping. Don't infer meaning from opaque codes. Prospects and leads are not deals until discovery is booked. Delivery, acceptance of completed work and support happen after a win and are tracked outside this review.
+
+For an organisation update, search by organisation, contact and email before proposing any new record. A reply in a live thread is evidence for that address. Flag only a confirmed invalid address. If no validity field is mapped, flag it once in the existing contact background or linked note; don't add a field.
+
+List all opportunities linked to the organisation, including closed and historical ones, using the store's supported listing or relationships. Don't guess IDs or treat search results as a complete list. If you can't establish the full set, say so before proposing changes that depend on it.
 
 ## 2. Check the basics (Check)
 
-List every open item that fails one of these:
+Flag open items with no next step or date, a next date in the past, silence past the next point in the chase sequence, or a mapped proposal stage with no proposal record. Flag lost items with no reason.
 
-- no next step, or no date
-- next date in the past
-- silent past the next step in the chase sequence below
-- stage `proposal` with no proposal record
-- `lost` with no reason
+When reconciling an organisation's deals, match new facts to the existing opportunity for each line item. Keep unrelated items and separate recurring services separate. Leave unmatched historical deals alone. Check amounts and totals against the evidence: separate one-off value from recurring amount, cadence, start and notice; distinguish invoices issued and due, deposit, remaining balance and payment status. Track the next action and date separately. An accepted proposal or won deal does not prove an invoice was issued or paid.
 
 ## 3. Decide what to do with each one (Judge)
 
@@ -51,9 +51,10 @@ Let the deal go after 3 chasers with no response, 4 at most. Chaser emails count
 | Silent at the limit | Draft the final email, then propose closing it as `lost` with reason `no-response`, and suppress for 90 days |
 | Waiting on the business | Put it at the top of the user's list for this week |
 | No clear owner on the buyer's side | Make ownership a term the proposal settles; it doesn't stop the deal |
-| Next step agreed in a call but not recorded | Ask the user and record it |
+| Next step agreed in a call but not recorded | Confirm the action and date with the user; propose recording them |
+| Optional work put off, not refused | Keep it open in the mapped delayed or deferred stage if available. Use the agreed revisit date for a separate dated action; propose correcting a stale expected close date separately |
 
-Every open item leaves this review with one action and one date.
+Use lost only for genuinely refused work or a closure the user approves under the chase policy. Every open item needs one next action and one date. If an agreed revisit date or a required expected close date is missing, ask for a real, approved date the store accepts before writing the affected change. Don't write literal placeholders or make up dates.
 
 ## 4. Check capacity (Fetch, then Judge)
 
@@ -77,27 +78,34 @@ A short, data-forward review:
 
 Measure what tells the business something: where work came from, the problem in the buyer's words, why deals were won or lost, delivery days against estimates. Not follower counts or message volume.
 
+For a record update, show the proposed before and after for each change, what would be created, and what stays unchanged, including unmatched deals. Name any blockers or store limits before asking for approval.
+
 ## 6. Approve and record (Approve, then Record)
 
-The user approves each chaser and each closure. After they do:
+Approval to update records does not authorise sending or closing. The user approves each chaser and each closure separately. A draft is not a sent message.
 
-- activity records for messages sent, with `approved_by`
-- stages, next steps and dates updated
-- a line in `outcomes.md` for every won or lost, with the reason
-- `suppression.md` updated for closed items (90 days), and new clients (permanent)
-- when a deal is won and the client is happy, a note to ask for a referral and case-study permission at the right moment
+Put each fact in one place and link to it rather than copying it between deal descriptions, notes and activities. Check the live store or connector's capabilities and schema against the profile before declaring a field or feature absent. Check whether the session is seeing stale schema information. If there is no mapped place for invoices, recurring terms, organisation notes or next steps, use an existing mapped note or activity linked to the relevant record. If organisation notes aren't supported, use a linked contact or deal. State the limitation; if there is no suitable mapped location, flag the blocker. Never invent fields or tools, or quietly drop the fact.
+
+After approval:
+
+- Record a sent email once as a completed activity (or completed task if that's the mapped equivalent), on the actual sent date, with `approved_by` as required by the records contract. Keep any follow-up as a separate open dated action. Check for an existing activity or action before creating one.
+- Update mapped stages, next steps and dates.
+- Add a line to `outcomes.md` or its mapped equivalent for each win or loss, with the reason.
+- Update `suppression.md` or its mapped equivalent for closed items (90 days) and new clients (permanent).
+- When a deal is won and the client is happy, note to ask for a referral and case-study permission at the right moment.
 
 ## 7. Check before finishing
 
-- Every open item has one next step and one date.
-- Every closed item has a reason in `outcomes.md`.
+- Read back each changed record and verify the fields that apply: links, stage, amount, category, dates and whether actions are completed or open. Report only confirmed changes; name anything you couldn't verify.
+- Every open item has one next action and date, or a stated blocker.
+- Every closed item has a reason in the mapped outcomes record.
 - Capacity was compared and any overload named.
 - Nothing was sent or closed without the user's yes.
 
 ## Output
 
 - The weekly review for the user: open items, chasers drafted, items proposed for closing, capacity by month, and outcomes since the last review.
-- After approval, records from [RECORDS.md](references/RECORDS.md) updated: activities, stages, next steps and dates, `outcomes.md` and `suppression.md`, or their places in the user's CRM.
+- After approval, the mapped records updated: activities, stages, next steps and dates, outcomes and suppression.
 
 ## What it replaces
 
@@ -107,17 +115,16 @@ Going through every open deal, working out what to chase or close, drafting the 
 
 | Problem | What to do |
 |---|---|
-| Deals are kept in more than one place | Bring the facts into the one store before reviewing |
-| The CRM's stages aren't mapped | Ask the user, and add the mapping to the profile |
+| Deals are kept in more than one place | Use the profile's store. Propose bringing in missing facts rather than keeping another list |
+| Stages or categories aren't mapped | Ask the user to confirm the mapping before using them |
 | No view on how likely a proposal is | Ask the user. Never invent a probability |
-| A next step was agreed but not recorded | Ask and record it |
 
 ## Never
 
 - send a chaser or close a deal without the user's yes
-- invent a probability, value or reason
+- invent a probability, value, date or reason
 - delete a record
-- keep a second list outside the records, or a pipeline of your own beside the user's CRM
+- keep a parallel pipeline outside the mapped store
 
 ## About this skill
 
