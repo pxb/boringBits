@@ -90,7 +90,7 @@ For a record update, show the proposed before and after for each change, what wo
 
 Approval to update records does not authorise sending or closing. The user approves each chaser and each closure separately. A draft is not a sent message.
 
-Put each fact in one place and link to it rather than copying it between deal descriptions, notes and activities. Check the live store or connector's capabilities and schema against the profile before declaring a field or feature absent. If a field or feature seems missing, check the live store before saying it is absent. If there is no mapped place for invoices, recurring terms, organisation notes or next steps, use an existing mapped note or activity linked to the relevant record. If organisation notes aren't supported, use a linked contact or deal. State the limitation; if there is no suitable mapped location, flag the blocker. Never invent fields or tools, or quietly drop the fact.
+Put each fact in one place and link to it rather than copying it between deal descriptions, notes and activities. Check the live store or connector's capabilities and schema against the profile before declaring a field or feature absent. If there is no mapped place for invoices, recurring terms, organisation notes or next steps, use an existing mapped note or activity linked to the relevant record. If organisation notes aren't supported, use a linked contact or deal. State the limitation; if there is no suitable mapped location, flag the blocker. Never invent fields or tools, or quietly drop the fact.
 
 After approval:
 
