@@ -28,7 +28,13 @@ List all opportunities linked to the organisation, including closed and historic
 
 ## 2. Check the basics (Check)
 
-Flag open items with no next step or date, a next date in the past, silence past the next point in the chase sequence, or a mapped proposal stage with no proposal record. Flag lost items with no reason.
+Look for these five faults:
+
+- No next step or date.
+- A next date in the past.
+- Silence past the next point in the chase sequence.
+- A mapped proposal stage with no proposal record.
+- A lost item with no reason.
 
 When reconciling an organisation's deals, match new facts to the existing opportunity for each line item. Keep unrelated items and separate recurring services separate. Leave unmatched historical deals alone. Check amounts and totals against the evidence: separate one-off value from recurring amount, cadence, start and notice; distinguish invoices issued and due, deposit, remaining balance and payment status. Track the next action and date separately. An accepted proposal or won deal does not prove an invoice was issued or paid.
 
@@ -84,7 +90,7 @@ For a record update, show the proposed before and after for each change, what wo
 
 Approval to update records does not authorise sending or closing. The user approves each chaser and each closure separately. A draft is not a sent message.
 
-Put each fact in one place and link to it rather than copying it between deal descriptions, notes and activities. Check the live store or connector's capabilities and schema against the profile before declaring a field or feature absent. Check whether the session is seeing stale schema information. If there is no mapped place for invoices, recurring terms, organisation notes or next steps, use an existing mapped note or activity linked to the relevant record. If organisation notes aren't supported, use a linked contact or deal. State the limitation; if there is no suitable mapped location, flag the blocker. Never invent fields or tools, or quietly drop the fact.
+Put each fact in one place and link to it rather than copying it between deal descriptions, notes and activities. Check the live store or connector's capabilities and schema against the profile before declaring a field or feature absent. If a field or feature seems missing, check the live store before saying it is absent. If there is no mapped place for invoices, recurring terms, organisation notes or next steps, use an existing mapped note or activity linked to the relevant record. If organisation notes aren't supported, use a linked contact or deal. State the limitation; if there is no suitable mapped location, flag the blocker. Never invent fields or tools, or quietly drop the fact.
 
 After approval:
 
