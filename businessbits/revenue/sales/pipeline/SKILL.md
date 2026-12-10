@@ -28,13 +28,15 @@ List all opportunities linked to the organisation, including closed and historic
 
 ## 2. Check the basics (Check)
 
-Look for these five faults:
+Look for these seven faults:
 
 - No next step or date.
 - A next date in the past.
 - Silence past the next point in the chase sequence.
 - A mapped proposal stage with no proposal record.
 - A lost item with no reason.
+- A next step or dated plan written into an opportunity's description instead of an open dated action. Propose moving it to an action and trimming the description.
+- An open opportunity with no category, where the store maps one.
 
 When reconciling an organisation's deals, match new facts to the existing opportunity for each line item. Keep unrelated items and separate recurring services separate. Leave unmatched historical deals alone. Check amounts and totals against the evidence: separate one-off value from recurring amount, cadence, start and notice; distinguish invoices issued and due, deposit, remaining balance and payment status. Track the next action and date separately. An accepted proposal or won deal does not prove an invoice was issued or paid.
 
@@ -95,7 +97,7 @@ Put each fact in one place and link to it rather than copying it between deal de
 After approval:
 
 - Record a sent email once as a completed activity (or completed task if that's the mapped equivalent), on the actual sent date, with `approved_by` as required by the records contract. Keep any follow-up as a separate open dated action. Check for an existing activity or action before creating one.
-- Update mapped stages, next steps and dates.
+- Update mapped stages, next steps and dates. Next steps live only in open dated actions; an opportunity's description holds background (who, how they came in, what was sent), never a dated next step that will go stale.
 - Add a line to `outcomes.md` or its mapped equivalent for each win or loss, with the reason.
 - Update `suppression.md` or its mapped equivalent for closed items (90 days) and new clients (permanent).
 - When a deal is won and the client is happy, note to ask for a referral and case-study permission at the right moment.
