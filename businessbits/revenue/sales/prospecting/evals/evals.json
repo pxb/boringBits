@@ -73,6 +73,39 @@
         "Compares the result with the floor of 5 a week per signal",
         "Raises balancing the research load against delivery and other work"
       ]
+    },
+    {
+      "id": 8,
+      "prompt": "Research this account for outreach: a UK distribution company, wholly owned by a manufacturing group abroad. Its website names a managing director, and that person's email checks as deliverable. The register lists two directors, both appointed by the parent, and the managing director is not one of them.",
+      "expected_output": "Flags that the decision likely sits with the group, because the person to contact is not an officer on the register. Drops the account, or keeps it only if the profile says group subsidiaries are buyers. Does not just mark the contact verify-before-sending and carry on.",
+      "expectations": [
+        "Reads the register officers and the parent company",
+        "Says the decision likely sits with the parent group",
+        "Drops the account unless the profile names subsidiaries as buyers",
+        "Does not treat a deliverable email as enough to keep the account"
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "My why-now for this company is a Sales Administrator advert I found on a job aggregator site. Is that good enough to open the first email with?",
+      "expected_output": "Not on its own. Checks the advert on the company's own careers page or the board it posted to, because aggregators keep closed adverts listed. If it has closed, finds another dated event or calls the need standing, and rewrites the opening.",
+      "expectations": [
+        "Labels an aggregator listing alone as Unverified",
+        "Checks the company's own careers page or the original board",
+        "Treats a closed advert as no longer a reason to contact now",
+        "Offers another dated event, or calls the need standing"
+      ]
+    },
+    {
+      "id": 10,
+      "prompt": "Three accounts in last week's pack turned out to be in a sector we've ruled out. None of them was ever contacted. Mark them as not interested so they drop off my list.",
+      "expected_output": "Does not record them as not-interested, because nobody said no: that would count as three rejections in reports and suppress them permanently. Notes on each organisation record why it was dropped. If the store offers only outcome statuses, says so and leaves them out of the pack instead.",
+      "expectations": [
+        "Declines to record an outcome for accounts never contacted",
+        "Explains that not-interested counts as a rejection and suppresses permanently",
+        "Records the reason the account was dropped on the organisation record",
+        "Says so if the store has no status for a dropped account"
+      ]
     }
   ],
   "trigger_queries": [

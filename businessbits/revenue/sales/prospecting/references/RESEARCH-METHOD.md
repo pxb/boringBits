@@ -10,6 +10,8 @@ Check the organisation against the suppression list, current clients, open enqui
 
 From the company register: exact name, number, status, incorporation date, registered office, officers with appointment dates, and the parent company where the register shows one. A company in liquidation, dissolving or with overdue filings is a reason to drop it.
 
+When the parent is a larger group, the decision usually sits with the group. Keep the account only if the person you would contact is an officer on the register, or the profile says group subsidiaries are buyers. A local managing director who isn't on the register is not enough.
+
 Don't state turnover you can't source. Don't treat a personal email domain as evidence of identity.
 
 ## 3. Domain
@@ -38,6 +40,8 @@ Accept a profile only when the result shows the person's full name and the compa
 ## 7. Why now
 
 One recent, dated, sourced event beats three vague ones. Carry the date. If there's no event, say the need is standing and label it **Likely**.
+
+Confirm a job advert on the company's own careers page, or on the board it posted to. Job aggregators keep adverts listed after they close, so an aggregator listing alone is **Unverified**. An advert that has closed is no longer a reason to contact them now: find another event or call the need standing.
 
 ## 8. Fit and angle
 
