@@ -6,7 +6,7 @@ compatibility: Works best with web search and browsing. Recording needs persiste
 metadata:
   author: Pedro Borrero, borre.ro
   support: none
-  version: "0.1"
+  version: "0.2"
   status: draft
 ---
 
@@ -92,6 +92,8 @@ The user picks which accounts to work, and sends every message. Nothing here sen
 ## 8. Record (Record)
 
 Create or update organisation and contact records for accounts the user accepts, with relationship `prospect`. An account that replies or engages becomes a `lead`. When the user reports what happened, append to `outcomes.md` and update `suppression.md` (90 days after contact; permanent for `not-interested`, `do-not-contact` and new clients). Outcomes are what later scoring learns from, so ask for them at the next run.
+
+An account dropped before anyone was contacted has no outcome. Never record it as `not-interested`: that means a person said no, it counts as a rejection in any report, and it suppresses the account permanently. Note why it was dropped on its organisation record instead. If the user's store has only outcome statuses, say so and leave the account out rather than misfile it.
 
 ## 9. Check before finishing
 
