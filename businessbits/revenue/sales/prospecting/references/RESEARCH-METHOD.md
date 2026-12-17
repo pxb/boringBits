@@ -39,7 +39,11 @@ Accept a profile only when the result shows the person's full name and the compa
 
 ## 7. Why now
 
-One recent, dated, sourced event beats three vague ones. Carry the date. If there's no event, say the need is standing and label it **Likely**.
+Look across every signal family in SKILL.md step 3, not only job adverts: growth and change, people, gaps, what their leaders say in public, and sector context. Each finding carries its date and source.
+
+Then join them into one picture: what is changing at this company and what that makes harder for the person you would contact. Several small, dated signals that point the same way beat one. If there's no event, say the need is standing and label it **Likely**.
+
+Read the company's whole careers page, every department, not only the advert that led you there. The mix of roles shows where the business is growing: a new team, a new region or a new product line often says more than any single advert.
 
 Confirm a job advert on the company's own careers page, or on the board it posted to. Job aggregators keep adverts listed after they close, so an aggregator listing alone is **Unverified**. An advert that has closed is no longer a reason to contact them now: find another event or call the need standing.
 

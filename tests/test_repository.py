@@ -57,7 +57,7 @@ CONTRACT_HEADINGS = ("## Output", "## What it replaces", "## When it goes wrong"
 SALES_RESOURCES = {
     "business-setup": {"templates/PROFILE-TEMPLATE.md"},
     "enquiry": set(),
-    "prospecting": {"references/RESEARCH-METHOD.md", "references/UK-CONTACT-RULES.md"},
+    "prospecting": {"references/RESEARCH-METHOD.md", "references/UK-CONTACT-RULES.md", "references/DRAFTING.md"},
     "proposal": {"references/PRICING.md", "references/MARKET-COMPARISON.md", "templates/SOW-TEMPLATE.md"},
     "pipeline": set(),
 }
