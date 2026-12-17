@@ -106,6 +106,31 @@
         "Records the reason the account was dropped on the organisation record",
         "Says so if the store has no status for a dropped account"
       ]
+    },
+    {
+      "id": 11,
+      "prompt": "Research this account for me: a 60-person manufacturer whose careers page has one sales executive advert. Draft the first email.",
+      "expected_output": "Reads the whole careers page across departments and looks beyond hiring (growth, premises, products, leaders' posts, reviews) before choosing an angle. Sets out the picture for the user first: what is changing, the likely pain for the contact, what the business does about it, the closest proof. The first email opens with the contact's pain through a specific, sourced fact, says what the business does about it with one proof point, asks one interest question, and is 60 to 120 words.",
+      "expectations": [
+        "Checks roles in every department, not only the sales advert",
+        "Looks for at least one signal family other than hiring",
+        "Writes the picture (change, pain, offer, proof) before drafting",
+        "Touch 1 opens with the reader's pain, not with 'I noticed' or the sender",
+        "Touch 1 says specifically what the business does and gives one proof point",
+        "Touch 1 ends with one question asking for interest, not a meeting or calendar link",
+        "Touch 1 is 60 to 120 words"
+      ]
+    },
+    {
+      "id": 12,
+      "prompt": "Here's my draft first email: 'Hi Sam, I noticed Acme is hiring. I help businesses remove manual admin with a short fixed-fee audit. Would you be open to a 20-minute chat?' Is it good to send?",
+      "expected_output": "Says it fails the swap test: with a competitor's name it still works, so it isn't personal. Points out it opens with the sender noticing rather than the reader's pain, the offer line is generic, there is no proof, and it asks for a meeting rather than interest. Offers a rewrite built from the research picture, or asks for the research if there is none.",
+      "expectations": [
+        "Applies the swap test and says the draft fails it",
+        "Flags the 'I noticed' opener and the generic offer line",
+        "Flags the meeting request as the call to action",
+        "Does not invent facts about the company to fix it"
+      ]
     }
   ],
   "trigger_queries": [

@@ -6,7 +6,7 @@ compatibility: Works best with web search and browsing. Recording needs persiste
 metadata:
   author: Pedro Borrero, borre.ro
   support: none
-  version: "0.2"
+  version: "0.3"
   status: draft
 ---
 
@@ -49,7 +49,15 @@ Default floor, unless the profile says otherwise: at least 5 accounts a week per
 
 Use the cheapest route first: this assistant's own web search, the company register, company websites, then any paid tools in the profile, within budget. Record the cost of each paid call.
 
-Use a signal: a dated, public reason this company might need help now. Examples: hiring for a role the work would support (a business advertising a job has published a budget for that need), a new site or product, an investment, a leadership change. For more accounts, add a signal rather than widening the area.
+Use signals: dated, public reasons this company might need help now. Hiring is one family among several, and rarely enough on its own:
+
+- **Growth and change:** new site, premises, region or product; a contract win; investment; an acquisition; strong filed results.
+- **People:** hiring in any department, not only sales (operations, customer success, finance, IT, product); a new leader in a role the work supports.
+- **Gaps:** something public that shows strain or a missing piece: slow or manual customer journeys on their own site, recurring complaints in reviews, a process their adverts describe being done by hand.
+- **What they say:** the owner's or leaders' own LinkedIn posts, interviews, newsletters and announcements, especially about plans or problems.
+- **Context:** sector or regulatory changes that land on businesses like theirs.
+
+For more accounts, add a signal family rather than widening the area.
 
 Industry codes on the register are self-reported. Treat them as a hint, never a rule.
 
@@ -61,7 +69,7 @@ Follow [RESEARCH-METHOD.md](references/RESEARCH-METHOD.md) for every account. In
 2. Confirm the domain resolves and is the real email domain.
 3. Find a **named person** who owns the problem. A generic inbox doesn't count. No named person, no account.
 4. Check the contact two ways: the email is deliverable, **and** the person still holds the role (register appointments, the company's own team page, recent news). Deliverable alone is `verify-before-sending`.
-5. Find one dated, sourced reason to contact them now. If there's no event, say the need is standing.
+5. Build the picture: what is changing at this company, from every signal you find, each dated and sourced. Read the whole careers page, every department, not one advert. If there's no event, say the need is standing.
 6. Match the closest proof from the profile.
 
 Every fact carries a source link and one status: **Verified** (primary source), **Likely** (strong indirect), **Unverified**, **Conflicting** or **Not found**. Don't trust a search summary for dates: models surface old reports as current. Open the source.
@@ -74,14 +82,14 @@ Read [UK-CONTACT-RULES.md](references/UK-CONTACT-RULES.md). For each contact, se
 
 Default, unless the profile says otherwise: four touches over about three weeks, email first, LinkedIn second, a call only after a reply.
 
-- Touch 1 opens with their real signal, in one or two lines, and asks one question about the cost of the problem.
-- Touch 2 links the matching case study with its headline result.
-- Touch 3 gives something useful on its own: a tip, a short check, a relevant fact with its source.
-- Touch 4 asks permission to close the loop.
+Follow [DRAFTING.md](references/DRAFTING.md). In short:
 
-Rules: the user's voice from the profile. One call to action per touch. Never put the internal angle or research notes in a message. Never tell them facts about their own business they'd find intrusive. No claims the profile's proof can't back. The first message carries the privacy notice line when one is required.
+- Before writing, set out the picture for the user: what is changing, the pain it creates for this person, what the business does about it, and the closest proof.
+- Touch 1 opens with their pain through their situation, says what the business does about it with one proof point, and asks one question for interest, not a meeting. 60 to 120 words.
+- Touches 2 to 4 each add something new: a different angle with the closest case, something useful on its own, then permission to close the loop.
+- Every draft passes the swap test: with a competitor's name in place of theirs, it no longer works.
 
-Check each draft: every fact in it appears in the research with a source.
+Check each draft against the list in DRAFTING.md, and that every fact in it appears in the research with a source.
 
 ## 7. Deliver the pack (Approve)
 
