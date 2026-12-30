@@ -6,13 +6,13 @@ compatibility: Any assistant that can read these files. Saving the profile needs
 metadata:
   author: Pedro Borrero, borre.ro
   support: none
-  version: "0.3"
+  version: "0.4"
   status: draft
 ---
 
 # Business setup
 
-Set up the sales skills for a one or two person UK business, usually a consultancy or an agency. The other skills read what this one writes, so get it right once and keep it short.
+Set up the BusinessBits skills for a one or two person UK business, usually a consultancy or an agency. The other skills read what this one writes, so get it right once and keep it short.
 
 Steps are labelled: **Fetch** reads a fact exactly, **Judge** needs weighing, **Check** tests the result, **Approve** is the user's decision, **Record** writes it down.
 
@@ -61,6 +61,8 @@ Then ask only for what is still missing, in short batches of three or four quest
 | Expected conversion, for planning | Their own guess for qualified inbound and for outbound, recorded as an assumption until outcomes replace it |
 | Payment terms | Builds 50% on signing and 50% on acceptance; fixed sessions paid before delivery; 14 days |
 
+The Invoicing and Check-ins sections can wait until the user first needs them. For payment details, record only where they are kept, never the details themselves.
+
 Write `unknown` for anything the user can't answer yet. The other skills treat `unknown` as a gap to flag, not a value to guess.
 
 ## 5. Voice (Fetch, then Judge)
@@ -108,6 +110,9 @@ Then tell the user what they can ask for now:
 - "Find me ten companies worth contacting this week." (prospecting)
 - "Write a proposal for this." (proposal)
 - "Review my pipeline." (pipeline)
+- "What needs me today?" (check-in)
+- "Invoice this client for the deposit." (invoice)
+- "Check this before I send it." (writing)
 
 ## 9. Check before finishing
 

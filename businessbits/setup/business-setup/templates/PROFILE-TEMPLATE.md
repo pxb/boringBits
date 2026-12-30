@@ -1,6 +1,6 @@
 # Business profile
 
-Written by the business setup skill. The enquiry, prospecting, proposal and pipeline skills read it. Write `unknown` for anything not yet known. Put the source after each fact in brackets.
+Written by the business setup skill. The other BusinessBits skills read it. Write `unknown` for anything not yet known. Put the source after each fact in brackets.
 
 ## Business
 
@@ -71,6 +71,22 @@ Written by the business setup skill. The enquiry, prospecting, proposal and pipe
 - This assistant can search the web (yes, no):
 - This assistant can open web pages (yes, no):
 - Tools the business pays for, with monthly budget:
+
+## Invoicing
+
+- How invoices are numbered:
+- Usual stages (for example half on acceptance, half on going live):
+- Tool that makes the invoice, or the template used:
+- Where payment details are kept (the place only, never the details):
+- Where sent and paid are recorded:
+
+## Check-ins
+
+- Who they are for:
+- Morning, afternoon and weekly times:
+- Most items on one list (default 3):
+- Paused areas, and until when:
+- Targets, with the period each covers:
 
 ## Records
 

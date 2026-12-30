@@ -1,6 +1,6 @@
 # Business records
 
-The sales skills read and write the same records. This file defines them. Every skill carries an identical copy, so each one works when installed alone. The canonical copy is `businessbits/RECORDS.md` in the BoringBits repository.
+The BusinessBits skills read and write the same records. This file defines them. Every skill carries an identical copy, so each one works when installed alone. The canonical copy is `businessbits/RECORDS.md` in the BoringBits repository.
 
 ## Where records live
 
@@ -26,6 +26,7 @@ business/
     enquiries/<yyyy-mm-dd>-<org-slug>.md
     opportunities/<org-slug>-<short-name>.md
     proposals/<opportunity-id>-v<n>.md
+    invoices/<number>.md
     activities/<yyyy-mm-dd>-<org-slug>-<type>.md
     outcomes.md                    one line per outcome, newest last
     suppression.md                 who not to contact, and until when
@@ -114,7 +115,27 @@ Each record file starts with YAML frontmatter holding the fields below, then fre
 | days | Delivery days the price assumes |
 | acceptance_test | How both sides will know it is done |
 | status | `draft`, `sent`, `accepted`, `declined` or `expired` |
-| changes | Numbered change notes after signing |
+| changes | Numbered change notes after signing. Each has the date, what changes, who agreed it and where it is written. A price or extra agreed in an email or on a call goes here the day it is agreed |
+
+### invoice
+
+One record per invoice or credit note, in the profile's store or its accounting software. Never edited once issued, apart from its status and dates.
+
+| Field | Meaning |
+|---|---|
+| number | Unique, and never reused |
+| organisation | Organisation id |
+| proposal | Proposal id the work was agreed in, with the change number if there is one |
+| lines | What each line is, its stage (`full`, `deposit`, `balance` or the month) and its amount. Work included at no charge is a line at 0 |
+| total | Amount and currency |
+| issued | Date |
+| due | Date |
+| status | `issued`, `sent`, `paid` or `credited`. A draft isn't a record |
+| sent | Date and evidence, or `unknown` |
+| paid | Date and evidence, or `unknown`. `unknown` doesn't mean unpaid |
+| credits | For a credit note, the number of the invoice it cancels, and why |
+
+Payment details, such as a bank account, never go in a record.
 
 ### activity
 
