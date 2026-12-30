@@ -25,7 +25,9 @@ Scope
    See THIRD-PARTY-NOTICES.md for the changes made in this distribution.
 4. The BusinessBits skills businessbits/setup/business-setup,
    businessbits/revenue/sales/enquiry, businessbits/revenue/sales/prospecting,
-   businessbits/revenue/sales/proposal and businessbits/revenue/sales/pipeline,
+   businessbits/revenue/sales/proposal, businessbits/revenue/sales/pipeline,
+   businessbits/setup/writing, businessbits/direction/planning/check-in and
+   businessbits/company/finance/invoice,
    and the shared record definitions in businessbits/RECORDS.md, and the
    businessbits/README.md overview, are original work by Pedro
    Borrero, borre.ro, available under the MIT License below. No third-party

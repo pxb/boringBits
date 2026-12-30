@@ -14,7 +14,7 @@ By Pedro Borrero, [borre.ro](https://borre.ro).
 
 ## BusinessBits
 
-[BusinessBits](businessbits/README.md) is the business partner in this repo: skills that run the everyday work of a one or two person UK business, grouped by business area and role. It starts with Revenue: setting up your business profile, handling enquiries, prospecting, proposals and the weekly pipeline review. They draft and record; you approve and send.
+[BusinessBits](businessbits/README.md) is the business partner in this repo: skills that run the everyday work of a one or two person UK business, grouped by business area and role. It covers setting up your business profile, writing in your own voice, a daily check-in and weekly review, handling enquiries, prospecting, proposals, the weekly pipeline review and invoices. They draft and record; you approve and send.
 
 ## How to use a skill
 

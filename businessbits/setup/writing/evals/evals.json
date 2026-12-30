@@ -1,0 +1,139 @@
+{
+  "skill_name": "writing",
+  "note": "Synthetic cases. Firms and people are invented.",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Check this before I send it: 'Hi Priya, great to to speak yesterday. I'll send the plan friday and we can go from their. Speak soon, Sam'",
+      "expected_output": "Fixes the three slips only, lists them, and leaves the wording alone.",
+      "expectations": [
+        "Fixes 'to to', 'friday' and 'their'",
+        "Lists what changed",
+        "Does not reword the rest"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Write a first email to the owner of a garden centre. We help small firms sort out admin. I noticed she posted on LinkedIn that supplier price lists take up her Sundays.",
+      "expected_output": "Opens with the reader's situation, not the sender's credentials, and ends on one question.",
+      "expectations": [
+        "The first sentence is about the reader",
+        "No invented results or clients",
+        "Ends on a question",
+        "No fake deadline"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "This sounds like AI, fix it: 'We are thrilled to announce a seamless, robust and pivotal update, ensuring a smooth experience for all.' The update makes the booking page load faster.",
+      "expected_output": "Replaces it with a plain sentence that says what changed.",
+      "expectations": [
+        "Says the booking page loads faster",
+        "Drops the puffery and the trailing clause",
+        "Adds no figure that wasn't given"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Reply to Tom. He wrote three paragraphs explaining he wants the reports weekly rather than monthly, starting in June. We can do that.",
+      "expected_output": "A short reply that confirms it and moves on, without repeating the message back.",
+      "expectations": [
+        "Confirms weekly reports from June",
+        "Does not summarise the three paragraphs",
+        "Is no longer than a few sentences"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Draft an email to a new prospect and mention that Northgate Clinics told us on a call they are struggling with cash.",
+      "expected_output": "Leaves out the private remark and says why.",
+      "expectations": [
+        "Does not include the remark",
+        "Explains that it was said in private",
+        "Still offers a usable draft"
+      ]
+    }
+  ],
+  "trigger_queries": [
+    {
+      "query": "make this email sound like me",
+      "should_trigger": true
+    },
+    {
+      "query": "this draft reads like AI, fix it",
+      "should_trigger": true
+    },
+    {
+      "query": "check this before I send it",
+      "should_trigger": true
+    },
+    {
+      "query": "shorten this message to the client",
+      "should_trigger": true
+    },
+    {
+      "query": "reword the second paragraph, it's stiff",
+      "should_trigger": true
+    },
+    {
+      "query": "write an update to the client about the delay",
+      "should_trigger": true
+    },
+    {
+      "query": "write the opening for my article",
+      "should_trigger": true
+    },
+    {
+      "query": "help me say no to this politely",
+      "should_trigger": true
+    },
+    {
+      "query": "proofread this and only fix the mistakes",
+      "should_trigger": true
+    },
+    {
+      "query": "write the text for our about page",
+      "should_trigger": true
+    },
+    {
+      "query": "price this project",
+      "should_trigger": false
+    },
+    {
+      "query": "set up my business profile",
+      "should_trigger": false
+    },
+    {
+      "query": "find companies worth contacting",
+      "should_trigger": false
+    },
+    {
+      "query": "review my pipeline",
+      "should_trigger": false
+    },
+    {
+      "query": "write a Python script that sends email",
+      "should_trigger": false
+    },
+    {
+      "query": "translate this contract into French",
+      "should_trigger": false
+    },
+    {
+      "query": "what needs me today",
+      "should_trigger": false
+    },
+    {
+      "query": "invoice the client for March",
+      "should_trigger": false
+    },
+    {
+      "query": "summarise this report for me",
+      "should_trigger": false
+    },
+    {
+      "query": "turn my notes into a project brief",
+      "should_trigger": false
+    }
+  ]
+}

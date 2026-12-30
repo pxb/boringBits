@@ -24,7 +24,8 @@ def frontmatter(text):
     return data
 
 ROOT = Path(__file__).resolve().parents[1]
-SALES_SKILLS = {"business-setup", "enquiry", "prospecting", "proposal", "pipeline"}
+SALES_SKILLS = {"business-setup", "enquiry", "prospecting", "proposal", "pipeline",
+                "writing", "check-in", "invoice"}
 SKILLS = {"project-prd", "business-context-map", "workflow-or-agent"} | SALES_SKILLS
 # Folder of each skill. Toolkit skills sit in skills/; BusinessBits nests by area and role.
 PATHS = {
@@ -36,6 +37,9 @@ PATHS = {
     "prospecting": "businessbits/revenue/sales/prospecting",
     "proposal": "businessbits/revenue/sales/proposal",
     "pipeline": "businessbits/revenue/sales/pipeline",
+    "writing": "businessbits/setup/writing",
+    "check-in": "businessbits/direction/planning/check-in",
+    "invoice": "businessbits/company/finance/invoice",
 }
 BB_RECORDS = "businessbits/RECORDS.md"
 CATALOGUE = {
@@ -49,6 +53,9 @@ BB_CATALOGUE = {
     "revenue/sales/prospecting/SKILL.md": "Prospecting",
     "revenue/sales/proposal/SKILL.md": "Proposal",
     "revenue/sales/pipeline/SKILL.md": "Pipeline",
+    "setup/writing/SKILL.md": "Writing",
+    "direction/planning/check-in/SKILL.md": "Check-in",
+    "company/finance/invoice/SKILL.md": "Invoice",
 }
 # Contract sections every BusinessBits skill carries, beyond its numbered steps.
 CONTRACT_HEADINGS = ("## Output", "## What it replaces", "## When it goes wrong", "## Never", "## About this skill")
@@ -60,6 +67,9 @@ SALES_RESOURCES = {
     "prospecting": {"references/RESEARCH-METHOD.md", "references/UK-CONTACT-RULES.md", "references/DRAFTING.md"},
     "proposal": {"references/PRICING.md", "references/MARKET-COMPARISON.md", "templates/SOW-TEMPLATE.md"},
     "pipeline": set(),
+    "writing": {"references/HOOKS.md"},
+    "check-in": set(),
+    "invoice": set(),
 }
 RESOURCE_DIRS = {"references", "templates", "scripts", "assets"}
 # sha256 of lower-case private names (clients, partners, people, internal systems).

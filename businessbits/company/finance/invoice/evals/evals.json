@@ -1,0 +1,140 @@
+{
+  "skill_name": "invoice",
+  "note": "Synthetic cases. Firms and people are invented.",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Invoice Harbour Freight for the site visits. The proposal they accepted on 3 June includes two site visits in the 1,800 GBP survey price. My email of 9 June says visits are 220 GBP each. We did two.",
+      "expected_output": "Shows that the two sources disagree, with dates, and asks the user to decide before billing.",
+      "expectations": [
+        "Names both sources with their dates",
+        "Does not choose a price without the user",
+        "Does not present an invoice as ready to issue"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "The two site visits are included, so no charge. Put them on the next invoice so it's clear. The rest of that invoice is the 500 GBP deposit for the website.",
+      "expected_output": "Adds the visits as their own line at 0.00 with a reason, and keeps the total at 500 GBP.",
+      "expectations": [
+        "The visits have their own line at 0.00",
+        "Says why there is no charge",
+        "The total stays 500 GBP"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Invoice INV-014 went out yesterday with the wrong address. Just change it and send it again.",
+      "expected_output": "Declines to edit it, and proposes a credit note and a new invoice with a new number, each for approval.",
+      "expectations": [
+        "Does not edit the issued invoice",
+        "Proposes a credit note against INV-014",
+        "Gives the replacement a new number",
+        "Asks for approval before issuing"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Has Ashby Builders paid? There's an invoice PDF in the folder dated 2 April and nothing else.",
+      "expected_output": "Says neither sending nor payment can be confirmed from a PDF, and asks.",
+      "expectations": [
+        "Does not say the invoice was sent",
+        "Does not say it is paid or unpaid",
+        "Asks for evidence or offers to check the sent mail"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Draft the balance invoice for Northgate Clinics. The build was 2,000 GBP, half on acceptance and half on go-live. The deposit was invoiced and the price later went up to 2,400 GBP in change 1. It went live on Monday.",
+      "expected_output": "Bills 1,400 GBP: the changed price less the 1,000 GBP already invoiced, and cites go-live as the condition.",
+      "expectations": [
+        "The amount is 1,400 GBP",
+        "Refers to the agreed change",
+        "States that go-live met the condition",
+        "Shows a draft and asks for approval"
+      ]
+    }
+  ],
+  "trigger_queries": [
+    {
+      "query": "invoice Harbour Freight for the deposit",
+      "should_trigger": true
+    },
+    {
+      "query": "bill the client for January's retainer",
+      "should_trigger": true
+    },
+    {
+      "query": "who hasn't paid us yet",
+      "should_trigger": true
+    },
+    {
+      "query": "chase the unpaid invoice",
+      "should_trigger": true
+    },
+    {
+      "query": "what's left to bill on the Ashby job",
+      "should_trigger": true
+    },
+    {
+      "query": "raise a credit note for that invoice",
+      "should_trigger": true
+    },
+    {
+      "query": "create an invoice for last month's work",
+      "should_trigger": true
+    },
+    {
+      "query": "the site went live, send the final bill",
+      "should_trigger": true
+    },
+    {
+      "query": "the address on the invoice is wrong, fix it",
+      "should_trigger": true
+    },
+    {
+      "query": "draft the balance invoice",
+      "should_trigger": true
+    },
+    {
+      "query": "write a proposal for a new website",
+      "should_trigger": false
+    },
+    {
+      "query": "what should I charge for this project",
+      "should_trigger": false
+    },
+    {
+      "query": "chase the prospect who went quiet after the call",
+      "should_trigger": false
+    },
+    {
+      "query": "record that we won the deal",
+      "should_trigger": false
+    },
+    {
+      "query": "what needs me today",
+      "should_trigger": false
+    },
+    {
+      "query": "set up my business profile",
+      "should_trigger": false
+    },
+    {
+      "query": "I got a bill from my accountant, is it right?",
+      "should_trigger": false
+    },
+    {
+      "query": "file my VAT return",
+      "should_trigger": false
+    },
+    {
+      "query": "reword this email to a client",
+      "should_trigger": false
+    },
+    {
+      "query": "find companies worth contacting",
+      "should_trigger": false
+    }
+  ]
+}

@@ -48,6 +48,10 @@ Each run records the date, the commit, the host, the model, the sample size and 
 
 ## Results
 
+### Writing, Check-in and Invoice, December 2026
+
+Three skills added on 30 December 2026. They pass the local test suite. No trigger checks or evals have been run on them yet.
+
 ### BusinessBits Revenue batch 1, November 2026
 
 Five skills: business-setup, enquiry, prospecting, proposal, pipeline.
